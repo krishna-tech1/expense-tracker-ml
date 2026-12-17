@@ -1,20 +1,35 @@
-# Expense_Tracker
-**Expense tracker web app**
-The Expense Tracker is a smart financial management tool that helps users log, categorize, and analyze their expenses. It integrates AI-based insights to provide financial recommendations and detect spending patterns, helping users manage their money effectively.
+# Expense Tracker ML
 
-With features like receipt uploads, currency selection, savings calculation, and AI-driven analytics, this application offers a comprehensive financial tracking solution.
+Smart personal finance tracker built with **Python**, **Streamlit**, and **scikit-learn** that automatically categorizes expenses and surfaces interactive spending insights.
 
-1️⃣ **Expense Logging & Categorization**
-Users can log their daily expenses with a description, amount, date, and category.
-AI automatically predicts the category based on the expense description.
-If the category is "Others," users can manually enter a custom category.
+## Features
 
-2️⃣****Smart Financial Insights (AI-Powered)** **🤖
-Monthly spending trends: Detects if spending is higher or lower than usual.
-Expense vs. Salary Analysis: If expenses exceed 80% of the salary, the system alerts the user.
-AI Budgeting Tips: Personalized saving recommendations(using openai)
+- **ML Expense Categorization**: Predicts expense categories from text descriptions using a trained `scikit-learn` classifier (`model.py` / `expense_classifier.pkl`).
+- **Interactive Analytics**: Month-wise category breakdowns, trend comparisons, and multi-chart dashboards built with **Plotly**, **Matplotlib**, and **Seaborn**.
+- **Budget Alerts**: Highlights spending trends and savings metrics against income thresholds.
 
-3️⃣ ****Interactive Data Visualization** **📊
-Pie Chart for category-wise spending (month-wise selection available).
-Bar Graphs to compare spending trends.
-Line Chart for monthly/yearly financial analysis.
+## Tech Stack
+
+- **Language & UI**: Python, Streamlit
+- **Machine Learning & Data**: scikit-learn, pandas, joblib
+- **Visualization**: Plotly, Matplotlib, Seaborn
+
+## Project Structure
+
+- `app.py` — Streamlit web dashboard
+- `model.py` & `expense_classifier.pkl` — Expense category training & serialized classifier
+- `expenses.csv` — Sample expense dataset
+- `requirements.txt` — Python package dependencies
+
+## Getting Started
+
+```bash
+git clone https://github.com/krishna-tech1/expense-tracker-ml.git
+cd expense-tracker-ml
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+## License
+
+Licensed under the [MIT License](./LICENSE).
